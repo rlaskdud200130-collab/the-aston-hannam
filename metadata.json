@@ -1,0 +1,6 @@
+{
+  "name": "The Aston Hannam",
+  "description": "한남동 하이엔드 프리미엄 레지던스 브리핑북 및 분양 문의 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
